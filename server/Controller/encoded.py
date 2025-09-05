@@ -7,7 +7,7 @@ path = "D:/Vasavi/E-Voting-System-Using-Blockchain/server/Faces"
 
 classNames = [os.path.splitext(file)[0] for file in os.listdir(path)]
 
-images = [cv2.imread(os.path.join(path, file)) for file in os.listdir(path)]
+images = [cv2.imread(os.path.join(path, file)) for file in os.listdir(path)] 
 
 def findEncodings(images):
     encodeList = []
